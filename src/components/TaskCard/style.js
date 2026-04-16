@@ -3,7 +3,7 @@ import { theme } from "../../styles/global";
 
 export const styles = StyleSheet.create({
   card: {
-    backgroundColor: "fff",
+    backgroundColor: "#fff",
     padding: 15,
     borderRadius: 15,
     marginBottom: 10,

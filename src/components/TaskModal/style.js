@@ -1,7 +1,7 @@
-import {StyleSheet} from "react-native";
-import {theme} from '../style.js';
+import { StyleSheet } from "react-native";
+import { theme } from "../../styles/global";
 
-export const styles =  StyleSheet.create({
+export const styles = StyleSheet.create({
     modalBody: {
         flex: 1,
         backgroundColor: theme.colors.background,
@@ -12,35 +12,30 @@ export const styles =  StyleSheet.create({
         fontWeight: "bold",
         marginBottom: 20,
     },
-    input : {
+    input: {
         backgroundColor: "#fff",
         padding: 15,
         borderRadius: 10,
         marginBottom: 15,
         borderWidth: 1,
-        borderColor: "#ddd"
+        borderColor: "#ddd",
     },
-    btnSave : {
+    btnSave: {
         backgroundColor: theme.colors.primary,
-        alignItems: 'center',
-        marginTop: 10,
-
+        padding: 15,
+        borderRadius: 8,
+        alignItems: "center",
+        marginBottom: 10,
     },
-    btnText :{
-        color: '#fff',
-        fontWeight: 'bold',
-
+    btnText: {
+        color: "#fff",
+        fontWeight: "bold",
+        fontSize: 16,
     },
-
-    btnCancelar : {
-        textAlign: 'center',
-        margin20 : 10,
-        color: "#f00",
-    }
-
-    
-
-
-
-
-})
+    btnCancelar: {
+        textAlign: "center",
+        marginTop: 20,
+        color: theme.colors.danger,
+        fontSize: 16,
+    },
+});

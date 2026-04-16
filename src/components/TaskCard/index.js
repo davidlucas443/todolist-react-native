@@ -1,5 +1,6 @@
-import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
+import { View, Text, TouchableOpacity } from "react-native";
 import { theme } from "../../styles/global";
+import { styles } from "./style";
 
 export default function TaskCard({ item, onDelete, onEdit }) {
   const priorityColor =
